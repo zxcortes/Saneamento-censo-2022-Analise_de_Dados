@@ -30,7 +30,7 @@
 
 ## Principais Resultados 
 
-Percentual de domicílios atendidos em cada serviço:
+Percentual de domicílios atendidos em cada serviço [IBGE CENSO 2022]:
 
 | Recorte | Água pela rede geral | Esgoto pela rede geral ou pluvial | Lixo coletado |
 |---|---:|---:|---:|
