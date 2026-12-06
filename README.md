@@ -10,7 +10,7 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![HTML/CSS/JS](https://img.shields.io/badge/HTML·CSS·JS-E34F26?logo=html5&logoColor=white)
 
-Clique na Prévia abaixo: 
+Clique na Prévia abaixo: ⬇️
 
 [![Prévia do dashboard](docs/img/preview.png)](https://zxcortes.github.io/Saneamento-censo-2022-Analise_de_Dados/)
 
